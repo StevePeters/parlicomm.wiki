@@ -46,7 +46,7 @@ Note this example pulls data from Parliament UK's 'Parties' [reference data](htt
 
 https://data.parliament.uk/membersdataplatform/services/mnis/members/query/House=Commons%7CIsEligible=true/ParliamentaryPosts%7CGovernmentPosts%7COppositionPosts/
 
-This will retrieve a full list of all current MPs, with additional data on their current and previous roles in Parliamentary, Government and/or Opposition posts.  For further information about how to query the API for multiple datasets, please see the [outputs documentation] (http://data.parliament.uk/membersdataplatform/memberquery.aspx#outputs).
+This will retrieve a full list of all current MPs, with additional data on their current and previous roles in Parliamentary, Government and/or Opposition posts.  For further information about how to query the API for multiple datasets, please see the [outputs documentation](http://data.parliament.uk/membersdataplatform/memberquery.aspx#outputs).
 
 
 
