@@ -37,9 +37,10 @@ However, I am more excited by the Linked data offering. As the name suggests, it
 For instance, imagine a world where I could write one query which blends official statistics from ONS and MHCLG about Housing in Parliamentary Constituencies, with questions asked about Housing by MPs for these constituencies.  That's one query, using the internet to blend on-demand three separate sources published in three separate data services, with each service providing data to common standards.  Yes, this is still probably some way off...but no harm in dreaming, and hats off to the UK Parliament Data people for their work on their Linked Data endpoint.  More experiments to follow.
 
 ## Using the member query engine - some examples
-   
-As you'll see from my code, I'm a Javascript 'kiddie' and regular user of the brilliant JQuery libraries, with a preference for working with data in JSON.  
-`<script async src="//jsfiddle.net/SemanticSteve/6zq3hjxg/4/embed/"></script>`
+
+I'm a Javascript 'kiddie' and regular user of the brilliant JQuery libraries, with a preference for working with data in JSON.  
+
+My general approach is to use JQuery AJAX requests to retrieve data, as per [this working JSFiddle example](http://jsfiddle.net/SemanticSteve/6zq3hjxg/8/).   
 
 
 
