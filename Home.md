@@ -42,5 +42,12 @@ I'm a Javascript 'kiddie' and regular user of the brilliant JQuery libraries, wi
 
 My general approach is to use JQuery AJAX requests to retrieve data, as per [this working JSFiddle example](http://jsfiddle.net/SemanticSteve/6zq3hjxg/8/).   
 
+Note this example pulls data from Parliament UK's 'Parties' [reference data] (http://data.parliament.uk/membersdataplatform/referencedata.aspx) source.  when using the query engine API, I can retrieve multiple facts about MPs or Lords in one pass.  For instance, replace the URL in the example with:
+
+https://data.parliament.uk/membersdataplatform/services/mnis/members/query/House=Commons%7CIsEligible=true/ParliamentaryPosts%7CGovernmentPosts%7COppositionPosts/
+
+This will retrieve a full list of all current MPs, with additional data on their current and previous roles in Parliamentary, Government and/or Opposition posts.  For further information about how to query the API for multiple datasets, please see the [outputs documentation] (http://data.parliament.uk/membersdataplatform/memberquery.aspx#outputs).
+
+
 
 
